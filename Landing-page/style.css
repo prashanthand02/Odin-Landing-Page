@@ -1,0 +1,11 @@
+* {
+    font-family: Roboto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #1f2937;
+    padding: 20px;
+}
