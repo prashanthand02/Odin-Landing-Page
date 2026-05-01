@@ -1,5 +1,5 @@
 * {
-    font-family: Roboto, Arial, Helvetica, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     margin: 0%;
 }
 
@@ -54,7 +54,7 @@
     font-size: 18px;
     color: #e5e7eb;
 }
-#sign-up-button {
+#sign-up-button1 {
     width: 120px;
     height: 40px;
     background-color: #3b82f6;
@@ -103,4 +103,32 @@
 #author {
     text-align: right;
     font-weight: bold;
+}
+.sign-up-section {
+    background-color: #3882f6;
+    color: #e5e7eb;
+    text-align: left;
+    height: 100px;
+    padding: 40px 150px;
+    margin: 100px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+}
+.sign-up {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-right: auto;
+    color: #e5e7eb;
+}
+#sign-up-button2 {
+    font-size: 24px;
+    border: #e5e7eb 2px solid ;
+    width: 150px;
+    height: 40px;
+    background-color: #3b82f6;
+    color: #e5e7eb;
+    border-radius: 8px;
+    cursor: pointer;
 }
